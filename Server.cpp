@@ -10,8 +10,6 @@
 #include <unistd.h>
 #include <thread>
 #include <mutex>
-//Noor Biadsa 213308711
-//Wesam jamhoor 212488399
 using namespace std;
 
 // Define a struct to represent a vertex in the graph
