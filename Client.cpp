@@ -4,8 +4,6 @@
 #include <netinet/in.h>
 #include <arpa/inet.h>
 #include <unistd.h> // Include this header for the close function
-//Noor Biadsa 213308711
-//Wesam jamhoor 212488399
 using namespace std;
 
 int main(int argc, char *argv[]) {
